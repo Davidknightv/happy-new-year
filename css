@@ -1,0 +1,43 @@
+/* Alap beállítások */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  min-height: 100vh;
+}
+
+/* Fejléc kép */
+.header-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: 1200px;
+}
+
+/* Videó */
+.main-video {
+  width: 100%;
+  height: auto;
+  max-width: 1200px;
+  margin-top: 10px;
+  border: none;
+  outline: none;
+  display: block;
+  background-color: #000;
+}
+
+/* Kisebb eszközök (telefon, tablet) */
+@media (max-width: 768px) {
+  .header-img,
+  .main-video {
+    max-width: 100%;
+  }
+}
